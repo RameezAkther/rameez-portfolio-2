@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/plus-jakarta-sans';
+@import './tokens.css';
+
+@layer base {
+  body {
+    @apply min-h-dvh bg-canvas font-sans text-foreground antialiased;
+    background-image: radial-gradient(ellipse 70% 55% at 35% 0%, var(--glow), transparent);
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-4 outline-accent;
+  }
+}

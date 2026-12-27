@@ -1,0 +1,55 @@
+:root {
+  --ink: #0b0714;
+  --paper: #faf9ff;
+  --lavender: #c9b9ff;
+  --violet: #6544c4;
+
+  color-scheme: dark;
+  --canvas: var(--ink);
+  --surface: #1d1928;
+  --hover: #30293f;
+  --foreground: var(--paper);
+  --secondary: #d3cedf;
+  --accent: var(--lavender);
+  --on-accent: var(--ink);
+  --action: #f4f1ed;
+  --on-action: var(--ink);
+  --glow: #7d50ff18;
+  --trail-palette: #00ff9d #ff245b #2e72ff #e635ff #00eaff #ff740f #912fff;
+  --trail-opacity: 1;
+  --trail-blend: screen;
+  --trail-filter: none;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --canvas: var(--paper);
+  --surface: #ece9f4;
+  --hover: #ded9ed;
+  --foreground: var(--ink);
+  --secondary: #453e54;
+  --accent: var(--violet);
+  --on-accent: var(--paper);
+  --action: var(--ink);
+  --on-action: var(--paper);
+  --glow: #9162f515;
+  --trail-opacity: 0.55;
+  --trail-blend: multiply;
+  --trail-filter: invert(1) hue-rotate(180deg);
+}
+
+@theme inline {
+  --font-sans: 'Plus Jakarta Sans Variable', system-ui, sans-serif;
+  --text-shadow-nav: 0 0 3px var(--canvas), 0 0 6px var(--canvas);
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-hover: var(--hover);
+  --color-foreground: var(--foreground);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-action: var(--action);
+  --color-on-action: var(--on-action);
+  --spacing-control: 2.5rem;
+  --spacing-header: 5rem;
+}
